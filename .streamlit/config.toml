@@ -1,0 +1,9 @@
+[client]
+# Prevent leaking raw Python stack traces or internal file paths in the browser UI.
+showErrorDetails = "none"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+maxUploadSize = 5

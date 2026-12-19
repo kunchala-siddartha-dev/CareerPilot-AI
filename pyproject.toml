@@ -1,0 +1,69 @@
+[build-system]
+requires = ["setuptools>=75.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "careerpilot-ai"
+version = "0.1.0"
+description = "Local-first, deterministic career readiness and resume intelligence platform."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic>=2.10,<3.0",
+    "pydantic-settings>=2.7,<3.0",
+    "python-dotenv>=1.0,<2.0",
+]
+
+[project.optional-dependencies]
+ui = [
+    "streamlit>=1.40,<2.0",
+]
+dev = [
+    "pytest>=9.0.3,<10.0",
+    "pytest-cov>=6.0,<8.0",
+    "ruff>=0.9,<1.0",
+    "mypy>=1.14,<2.0",
+    "pip-audit>=2.7,<3.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["careerpilot*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+markers = [
+    "unit: fast isolated unit tests",
+    "integration: tests involving local filesystem or SQLite",
+    "security: negative and security-boundary tests",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+src = ["careerpilot", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S", "N", "SIM", "RUF"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**/*.py" = ["S101", "S105", "S106", "S108"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["careerpilot"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+warn_unused_configs = true
+warn_redundant_casts = true
+warn_unused_ignores = true
+disallow_untyped_defs = true
+disallow_incomplete_defs = true
+check_untyped_defs = true
+no_implicit_optional = true
+packages = ["careerpilot"]
