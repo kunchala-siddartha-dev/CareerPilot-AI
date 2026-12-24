@@ -10,6 +10,7 @@ env/
 
 # Runtime local data, logs & databases
 data/
+!careerpilot/domain/data/
 logs/
 uploads/
 exports/

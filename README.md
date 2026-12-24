@@ -7,9 +7,10 @@ Local-first, deterministic career readiness, resume intelligence, and applicatio
 ## Current Status
 
 - **Segment 0 (Foundation & Configuration):** Implemented (`careerpilot/foundation/`, tests, tooling, PRD-00)
-- **Segments 1–9:** Pending review & approval of Segment 0
+- **Segment 1 (Skill Intelligence Engine):** Implemented (`careerpilot/domain/`, v1.0.0 SWE/Data/Cloud vocabulary, tests, PRD-01)
+- **Segments 2–9:** Pending
 
-See [docs/product/PRD-00-foundation.md](docs/product/PRD-00-foundation.md) for Segment 0 specifications.
+See [docs/product/PRD-00-foundation.md](docs/product/PRD-00-foundation.md) and [docs/product/PRD-01-skill-intelligence.md](docs/product/PRD-01-skill-intelligence.md) for specifications.
 
 ## Local Setup (Windows / PowerShell)
 
@@ -58,3 +59,5 @@ Lowest to highest priority:
 
 - `careerpilot/foundation/` holds settings, idempotent PII-safe logging, and typed exceptions/safe errors.
 - It must never import `streamlit`, `domain`, `services`, `repositories`, `infrastructure`, or `ui`.
+- `careerpilot/domain/` holds pure-Python domain logic and the bundled versioned skill vocabulary (`careerpilot/domain/data/skills_v1.json`).
+- It may import the standard library and `careerpilot.foundation`, and must never import `streamlit`, `sqlite3`, `pypdf`, `docx`, `services`, `repositories`, `infrastructure`, or `ui`.

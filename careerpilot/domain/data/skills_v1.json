@@ -1,0 +1,547 @@
+{
+  "dictionary_version": "1.0.0",
+  "domain": "Software Engineering, Data, and Cloud/IT",
+  "skills": [
+    {
+      "canonical_name": "Python",
+      "category": "Languages",
+      "aliases": ["Py", "Python 3", "Python3", "Python 2"]
+    },
+    {
+      "canonical_name": "Java",
+      "category": "Languages",
+      "aliases": ["Core Java", "Java SE", "Java EE", "Java 8", "Java 11", "Java 17", "Java 21"]
+    },
+    {
+      "canonical_name": "JavaScript",
+      "category": "Languages",
+      "aliases": ["JS", "ECMAScript", "ES6", "Vanilla JS"]
+    },
+    {
+      "canonical_name": "TypeScript",
+      "category": "Languages",
+      "aliases": ["TS"]
+    },
+    {
+      "canonical_name": "C",
+      "category": "Languages",
+      "aliases": ["C Programming", "ANSI C"],
+      "case_sensitive_terms": ["C"]
+    },
+    {
+      "canonical_name": "C++",
+      "category": "Languages",
+      "aliases": ["CPP", "C Plus Plus"]
+    },
+    {
+      "canonical_name": "C#",
+      "category": "Languages",
+      "aliases": ["CSharp", "C Sharp"]
+    },
+    {
+      "canonical_name": "Go",
+      "category": "Languages",
+      "aliases": ["Golang"],
+      "case_sensitive_terms": ["Go"]
+    },
+    {
+      "canonical_name": "Rust",
+      "category": "Languages",
+      "aliases": ["Rustlang"],
+      "case_sensitive_terms": ["Rust"]
+    },
+    {
+      "canonical_name": "R",
+      "category": "Languages",
+      "aliases": ["R Programming", "R Language"],
+      "case_sensitive_terms": ["R"]
+    },
+    {
+      "canonical_name": "Scala",
+      "category": "Languages",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Kotlin",
+      "category": "Languages",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Swift",
+      "category": "Languages",
+      "aliases": [],
+      "case_sensitive_terms": ["Swift"]
+    },
+    {
+      "canonical_name": "PHP",
+      "category": "Languages",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Ruby",
+      "category": "Languages",
+      "aliases": [],
+      "case_sensitive_terms": ["Ruby"]
+    },
+    {
+      "canonical_name": "Bash",
+      "category": "Languages",
+      "aliases": ["Shell Scripting", "Shell Script", "Bourne Again Shell"]
+    },
+    {
+      "canonical_name": "PowerShell",
+      "category": "Languages",
+      "aliases": ["PS1", "Windows PowerShell"]
+    },
+    {
+      "canonical_name": "HTML",
+      "category": "Languages",
+      "aliases": ["HTML5"]
+    },
+    {
+      "canonical_name": "CSS",
+      "category": "Languages",
+      "aliases": ["CSS3"]
+    },
+    {
+      "canonical_name": "SQL",
+      "category": "Data/Databases",
+      "aliases": ["Structured Query Language"]
+    },
+    {
+      "canonical_name": "PostgreSQL",
+      "category": "Data/Databases",
+      "aliases": ["Postgres", "PSQL", "PG", "Postgres DB"]
+    },
+    {
+      "canonical_name": "MySQL",
+      "category": "Data/Databases",
+      "aliases": []
+    },
+    {
+      "canonical_name": "SQL Server",
+      "category": "Data/Databases",
+      "aliases": ["MSSQL", "MS SQL", "Microsoft SQL Server", "T-SQL", "TSQL"]
+    },
+    {
+      "canonical_name": "SQLite",
+      "category": "Data/Databases",
+      "aliases": ["SQLite3"]
+    },
+    {
+      "canonical_name": "Oracle Database",
+      "category": "Data/Databases",
+      "aliases": ["Oracle DB", "PL/SQL"]
+    },
+    {
+      "canonical_name": "MongoDB",
+      "category": "Data/Databases",
+      "aliases": ["Mongo"]
+    },
+    {
+      "canonical_name": "Redis",
+      "category": "Data/Databases",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Elasticsearch",
+      "category": "Data/Databases",
+      "aliases": ["Elastic Search"]
+    },
+    {
+      "canonical_name": "DynamoDB",
+      "category": "Data/Databases",
+      "aliases": ["Amazon DynamoDB", "AWS DynamoDB"]
+    },
+    {
+      "canonical_name": "NoSQL",
+      "category": "Data/Databases",
+      "aliases": ["Non-Relational Databases", "No-SQL"]
+    },
+    {
+      "canonical_name": "Snowflake",
+      "category": "Data/Databases",
+      "aliases": []
+    },
+    {
+      "canonical_name": "BigQuery",
+      "category": "Data/Databases",
+      "aliases": ["Google BigQuery"]
+    },
+    {
+      "canonical_name": "Apache Spark",
+      "category": "Data/Databases",
+      "aliases": ["Spark", "PySpark"],
+      "case_sensitive_terms": ["Spark"]
+    },
+    {
+      "canonical_name": "Apache Kafka",
+      "category": "Data/Databases",
+      "aliases": ["Kafka"]
+    },
+    {
+      "canonical_name": "Apache Airflow",
+      "category": "Data/Databases",
+      "aliases": ["Airflow"]
+    },
+    {
+      "canonical_name": "dbt",
+      "category": "Data/Databases",
+      "aliases": ["Data Build Tool"]
+    },
+    {
+      "canonical_name": "Pandas",
+      "category": "Data/Databases",
+      "aliases": []
+    },
+    {
+      "canonical_name": "NumPy",
+      "category": "Data/Databases",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Power BI",
+      "category": "Data/Databases",
+      "aliases": ["PowerBI"]
+    },
+    {
+      "canonical_name": "Tableau",
+      "category": "Data/Databases",
+      "aliases": []
+    },
+    {
+      "canonical_name": "ETL",
+      "category": "Data/Databases",
+      "aliases": ["ELT", "Data Pipeline", "Data Pipelines"]
+    },
+    {
+      "canonical_name": "Data Warehousing",
+      "category": "Data/Databases",
+      "aliases": ["Data Warehouse", "DWH"]
+    },
+    {
+      "canonical_name": "Machine Learning",
+      "category": "Data/Databases",
+      "aliases": ["ML"]
+    },
+    {
+      "canonical_name": "AWS",
+      "category": "Cloud/DevOps",
+      "aliases": ["Amazon Web Services"]
+    },
+    {
+      "canonical_name": "Microsoft Azure",
+      "category": "Cloud/DevOps",
+      "aliases": ["Azure", "MS Azure"]
+    },
+    {
+      "canonical_name": "Google Cloud Platform",
+      "category": "Cloud/DevOps",
+      "aliases": ["GCP", "Google Cloud"]
+    },
+    {
+      "canonical_name": "Docker",
+      "category": "Cloud/DevOps",
+      "aliases": ["Docker Compose", "Containerization"]
+    },
+    {
+      "canonical_name": "Kubernetes",
+      "category": "Cloud/DevOps",
+      "aliases": ["K8s", "K8", "Kube"]
+    },
+    {
+      "canonical_name": "Helm",
+      "category": "Cloud/DevOps",
+      "aliases": ["Helm Charts"],
+      "case_sensitive_terms": ["Helm"]
+    },
+    {
+      "canonical_name": "Terraform",
+      "category": "Cloud/DevOps",
+      "aliases": ["TF"]
+    },
+    {
+      "canonical_name": "Ansible",
+      "category": "Cloud/DevOps",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Jenkins",
+      "category": "Cloud/DevOps",
+      "aliases": []
+    },
+    {
+      "canonical_name": "GitHub Actions",
+      "category": "Cloud/DevOps",
+      "aliases": ["GH Actions"]
+    },
+    {
+      "canonical_name": "GitLab CI",
+      "category": "Cloud/DevOps",
+      "aliases": ["GitLab CI/CD"]
+    },
+    {
+      "canonical_name": "CI/CD",
+      "category": "Cloud/DevOps",
+      "aliases": ["CI-CD", "Continuous Integration", "Continuous Delivery", "Continuous Deployment"]
+    },
+    {
+      "canonical_name": "Infrastructure as Code",
+      "category": "Cloud/DevOps",
+      "aliases": ["IaC"]
+    },
+    {
+      "canonical_name": "Linux",
+      "category": "Cloud/DevOps",
+      "aliases": ["Ubuntu", "RHEL", "CentOS", "Debian"]
+    },
+    {
+      "canonical_name": "Nginx",
+      "category": "Cloud/DevOps",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Prometheus",
+      "category": "Cloud/DevOps",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Grafana",
+      "category": "Cloud/DevOps",
+      "aliases": []
+    },
+    {
+      "canonical_name": "AWS Lambda",
+      "category": "Cloud/DevOps",
+      "aliases": ["Lambda Functions"]
+    },
+    {
+      "canonical_name": "Amazon S3",
+      "category": "Cloud/DevOps",
+      "aliases": ["AWS S3", "S3"]
+    },
+    {
+      "canonical_name": "Amazon EC2",
+      "category": "Cloud/DevOps",
+      "aliases": ["AWS EC2", "EC2"]
+    },
+    {
+      "canonical_name": "Amazon RDS",
+      "category": "Cloud/DevOps",
+      "aliases": ["AWS RDS", "RDS"]
+    },
+    {
+      "canonical_name": "Git",
+      "category": "Cloud/DevOps",
+      "aliases": ["Version Control"]
+    },
+    {
+      "canonical_name": "GitHub",
+      "category": "Cloud/DevOps",
+      "aliases": []
+    },
+    {
+      "canonical_name": "GitLab",
+      "category": "Cloud/DevOps",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Observability",
+      "category": "Cloud/DevOps",
+      "aliases": ["OpenTelemetry", "OTel"]
+    },
+    {
+      "canonical_name": ".NET",
+      "category": "Frameworks",
+      "aliases": [".NET Core", ".NET Framework", "DotNet", "Dot Net"]
+    },
+    {
+      "canonical_name": "ASP.NET Core",
+      "category": "Frameworks",
+      "aliases": ["ASP.NET", "ASPNET Core"]
+    },
+    {
+      "canonical_name": "Node.js",
+      "category": "Frameworks",
+      "aliases": ["NodeJS", "Node JS"]
+    },
+    {
+      "canonical_name": "Express.js",
+      "category": "Frameworks",
+      "aliases": ["ExpressJS", "Express"],
+      "case_sensitive_terms": ["Express"]
+    },
+    {
+      "canonical_name": "React",
+      "category": "Frameworks",
+      "aliases": ["React.js", "ReactJS"]
+    },
+    {
+      "canonical_name": "Next.js",
+      "category": "Frameworks",
+      "aliases": ["NextJS"]
+    },
+    {
+      "canonical_name": "Angular",
+      "category": "Frameworks",
+      "aliases": ["AngularJS"]
+    },
+    {
+      "canonical_name": "Vue.js",
+      "category": "Frameworks",
+      "aliases": ["Vue", "VueJS"]
+    },
+    {
+      "canonical_name": "Django",
+      "category": "Frameworks",
+      "aliases": ["Django REST Framework", "DRF"]
+    },
+    {
+      "canonical_name": "Flask",
+      "category": "Frameworks",
+      "aliases": []
+    },
+    {
+      "canonical_name": "FastAPI",
+      "category": "Frameworks",
+      "aliases": ["Fast API"]
+    },
+    {
+      "canonical_name": "Spring Boot",
+      "category": "Frameworks",
+      "aliases": ["SpringBoot", "Spring Framework"]
+    },
+    {
+      "canonical_name": "Ruby on Rails",
+      "category": "Frameworks",
+      "aliases": ["Rails", "RoR"],
+      "case_sensitive_terms": ["Rails"]
+    },
+    {
+      "canonical_name": "Streamlit",
+      "category": "Frameworks",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Pydantic",
+      "category": "Frameworks",
+      "aliases": []
+    },
+    {
+      "canonical_name": "SQLAlchemy",
+      "category": "Frameworks",
+      "aliases": []
+    },
+    {
+      "canonical_name": "pytest",
+      "category": "Frameworks",
+      "aliases": ["py.test"]
+    },
+    {
+      "canonical_name": "JUnit",
+      "category": "Frameworks",
+      "aliases": []
+    },
+    {
+      "canonical_name": "PyTorch",
+      "category": "Frameworks",
+      "aliases": []
+    },
+    {
+      "canonical_name": "TensorFlow",
+      "category": "Frameworks",
+      "aliases": ["TF2"]
+    },
+    {
+      "canonical_name": "Scikit-learn",
+      "category": "Frameworks",
+      "aliases": ["sklearn", "scikit learn"]
+    },
+    {
+      "canonical_name": "REST APIs",
+      "category": "Core Engineering",
+      "aliases": ["REST API", "RESTful API", "RESTful APIs", "RESTful", "REST"],
+      "case_sensitive_terms": ["REST"]
+    },
+    {
+      "canonical_name": "GraphQL",
+      "category": "Core Engineering",
+      "aliases": []
+    },
+    {
+      "canonical_name": "gRPC",
+      "category": "Core Engineering",
+      "aliases": ["Protobuf", "Protocol Buffers"]
+    },
+    {
+      "canonical_name": "WebSockets",
+      "category": "Core Engineering",
+      "aliases": ["WebSocket"]
+    },
+    {
+      "canonical_name": "Microservices",
+      "category": "Core Engineering",
+      "aliases": ["Microservices Architecture", "Microservice Architecture"]
+    },
+    {
+      "canonical_name": "System Design",
+      "category": "Core Engineering",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Software Architecture",
+      "category": "Core Engineering",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Distributed Systems",
+      "category": "Core Engineering",
+      "aliases": []
+    },
+    {
+      "canonical_name": "Event-Driven Architecture",
+      "category": "Core Engineering",
+      "aliases": ["EDA"]
+    },
+    {
+      "canonical_name": "Object-Oriented Programming",
+      "category": "Core Engineering",
+      "aliases": ["OOP", "OOD", "Object Oriented Programming"]
+    },
+    {
+      "canonical_name": "Data Structures & Algorithms",
+      "category": "Core Engineering",
+      "aliases": ["Data Structures", "Algorithms", "DSA"]
+    },
+    {
+      "canonical_name": "Test-Driven Development",
+      "category": "Core Engineering",
+      "aliases": ["TDD"]
+    },
+    {
+      "canonical_name": "Unit Testing",
+      "category": "Core Engineering",
+      "aliases": ["Unit Tests"]
+    },
+    {
+      "canonical_name": "Integration Testing",
+      "category": "Core Engineering",
+      "aliases": ["Integration Tests"]
+    },
+    {
+      "canonical_name": "Agile",
+      "category": "Core Engineering",
+      "aliases": ["Agile Methodology", "Agile Methodologies", "Scrum"]
+    },
+    {
+      "canonical_name": "Application Security",
+      "category": "Core Engineering",
+      "aliases": ["AppSec", "OWASP"]
+    },
+    {
+      "canonical_name": "OAuth 2.0",
+      "category": "Core Engineering",
+      "aliases": ["OAuth2", "OAuth", "OIDC", "OpenID Connect"]
+    }
+  ]
+}

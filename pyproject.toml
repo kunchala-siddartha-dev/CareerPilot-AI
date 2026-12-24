@@ -29,6 +29,9 @@ dev = [
 [tool.setuptools.packages.find]
 include = ["careerpilot*"]
 
+[tool.setuptools.package-data]
+"careerpilot.domain.data" = ["*.json"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "-q --strict-markers"
