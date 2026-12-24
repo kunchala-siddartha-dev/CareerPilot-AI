@@ -10,9 +10,10 @@ Local-first, deterministic career readiness, resume intelligence, and applicatio
 - **Segment 1 (Skill Intelligence Engine):** Implemented (`careerpilot/domain/`, v1.0.0 SWE/Data/Cloud vocabulary, tests, PRD-01)
 - **Segment 2 (Candidate Profile Management):** Implemented (`careerpilot/domain/profile_models.py`, `careerpilot/repositories/`, `careerpilot/services/`, SQLite migrations, tests, PRD-02)
 - **Segment 3 (Resume Intake & Document Processing):** Implemented (`careerpilot/domain/resume_models.py`, `careerpilot/infrastructure/`, `resume_repository.py`, `resume_service.py`, migration v2, tests, PRD-03)
-- **Segments 4–9:** Pending
+- **Segment 4 (Job Description Processing):** Implemented (`careerpilot/domain/jd_models.py`, `jd_extractor.py`, `jd_repository.py`, `jd_service.py`, migration v3, tests, PRD-04)
+- **Segments 5–9:** Pending
 
-See [PRD-00](docs/product/PRD-00-foundation.md), [PRD-01](docs/product/PRD-01-skill-intelligence.md), [PRD-02](docs/product/PRD-02-candidate-profile.md), and [PRD-03](docs/product/PRD-03-resume-intake.md) for specifications.
+See [PRD-00](docs/product/PRD-00-foundation.md), [PRD-01](docs/product/PRD-01-skill-intelligence.md), [PRD-02](docs/product/PRD-02-candidate-profile.md), [PRD-03](docs/product/PRD-03-resume-intake.md), and [PRD-04](docs/product/PRD-04-job-description.md) for specifications.
 
 ## Local Setup (Windows / PowerShell)
 

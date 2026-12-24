@@ -138,6 +138,40 @@ MIGRATIONS: tuple[SchemaMigration, ...] = (
             """,
         ),
     ),
+    SchemaMigration(
+        version=3,
+        name="add_job_description_tables",
+        statements=(
+            """
+            CREATE TABLE IF NOT EXISTS job_descriptions (
+                job_id TEXT PRIMARY KEY,
+                title TEXT,
+                company TEXT,
+                raw_text TEXT NOT NULL,
+                normalized_text TEXT NOT NULL,
+                created_at TEXT NOT NULL
+            )
+            """,
+            """
+            CREATE TABLE IF NOT EXISTS job_requirements (
+                requirement_id TEXT PRIMARY KEY,
+                job_id TEXT NOT NULL,
+                canonical_skill_or_criterion TEXT NOT NULL,
+                source_phrase TEXT NOT NULL,
+                category TEXT NOT NULL,
+                review_state TEXT NOT NULL
+                    CHECK (review_state IN ('detected', 'confirmed', 'removed', 'user_added')),
+                FOREIGN KEY (job_id)
+                    REFERENCES job_descriptions (job_id)
+                    ON DELETE CASCADE
+            )
+            """,
+            """
+            CREATE INDEX IF NOT EXISTS idx_jd_req_job_id
+                ON job_requirements (job_id)
+            """,
+        ),
+    ),
 )
 
 

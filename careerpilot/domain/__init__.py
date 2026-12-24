@@ -1,5 +1,19 @@
 """Public interface for CareerPilot AI pure-Python domain intelligence."""
 
+from careerpilot.domain.jd_extractor import ExtractedRequirement, JDRequirementExtractor
+from careerpilot.domain.jd_models import (
+    ALLOWED_REQUIREMENT_CATEGORIES,
+    CATEGORY_EDUCATION,
+    CATEGORY_EXPERIENCE,
+    CATEGORY_OTHER,
+    MAX_JD_TEXT_LEN,
+    JobDescription,
+    JobDescriptionWithRequirements,
+    JobRequirement,
+    ReviewState,
+    normalize_jd_text,
+    validate_requirement_category,
+)
 from careerpilot.domain.profile_models import (
     CandidateProfile,
     CandidateSkill,
@@ -47,21 +61,32 @@ from careerpilot.domain.skill_vocab import (
 )
 
 __all__ = [
+    "ALLOWED_REQUIREMENT_CATEGORIES",
     "ALLOWED_RESUME_EXTENSIONS",
+    "CATEGORY_EDUCATION",
+    "CATEGORY_EXPERIENCE",
+    "CATEGORY_OTHER",
     "DEFAULT_VOCABULARY_PACKAGE",
     "DEFAULT_VOCABULARY_RESOURCE",
+    "MAX_JD_TEXT_LEN",
     "MAX_RESUME_TEXT_LEN",
     "CandidateProfile",
     "CandidateSkill",
     "EducationRecord",
     "ExperienceRecord",
     "ExtractedDocument",
+    "ExtractedRequirement",
     "ExtractedSkill",
     "FullCandidateProfile",
+    "JDRequirementExtractor",
+    "JobDescription",
+    "JobDescriptionWithRequirements",
+    "JobRequirement",
     "MatchType",
     "ProjectRecord",
     "ResumeDocument",
     "ResumeStatus",
+    "ReviewState",
     "SkillCategory",
     "SkillEntry",
     "SkillExtractionResult",
@@ -76,6 +101,7 @@ __all__ = [
     "load_default_vocabulary",
     "load_vocabulary_from_dict",
     "load_vocabulary_from_json",
+    "normalize_jd_text",
     "normalize_text",
     "normalize_token",
     "validate_date_order",
@@ -83,5 +109,6 @@ __all__ = [
     "validate_iso_date",
     "validate_optional_iso_date",
     "validate_phone",
+    "validate_requirement_category",
     "validate_vocabulary",
 ]
