@@ -1,5 +1,12 @@
 """Public interface for CareerPilot AI pure-Python domain intelligence."""
 
+from careerpilot.domain.gap_analysis import (
+    FORBIDDEN_ABILITY_PHRASES,
+    GapAnalysisReport,
+    GapAnalyzer,
+    GapItem,
+    GapTier,
+)
 from careerpilot.domain.jd_extractor import ExtractedRequirement, JDRequirementExtractor
 from careerpilot.domain.jd_models import (
     ALLOWED_REQUIREMENT_CATEGORIES,
@@ -76,6 +83,7 @@ __all__ = [
     "CATEGORY_OTHER",
     "DEFAULT_VOCABULARY_PACKAGE",
     "DEFAULT_VOCABULARY_RESOURCE",
+    "FORBIDDEN_ABILITY_PHRASES",
     "MAX_JD_TEXT_LEN",
     "MAX_RESUME_TEXT_LEN",
     "CandidateProfile",
@@ -88,6 +96,10 @@ __all__ = [
     "ExtractedRequirement",
     "ExtractedSkill",
     "FullCandidateProfile",
+    "GapAnalysisReport",
+    "GapAnalyzer",
+    "GapItem",
+    "GapTier",
     "JDRequirementExtractor",
     "JobDescription",
     "JobDescriptionWithRequirements",
