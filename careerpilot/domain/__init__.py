@@ -1,5 +1,12 @@
 """Public interface for CareerPilot AI pure-Python domain intelligence."""
 
+from careerpilot.domain.application_prep import (
+    OFFICIAL_SUBMISSION_CHECKLIST,
+    ApplicationDraft,
+    ApplicationPackage,
+    ChecklistItem,
+    SubmissionStatus,
+)
 from careerpilot.domain.gap_analysis import (
     FORBIDDEN_ABILITY_PHRASES,
     GapAnalysisReport,
@@ -95,8 +102,12 @@ __all__ = [
     "MAX_JD_TEXT_LEN",
     "MAX_RESUME_TEXT_LEN",
     "METRIC_PLACEHOLDER",
+    "OFFICIAL_SUBMISSION_CHECKLIST",
+    "ApplicationDraft",
+    "ApplicationPackage",
     "CandidateProfile",
     "CandidateSkill",
+    "ChecklistItem",
     "CoverageStatus",
     "EducationRecord",
     "EvidenceItem",
@@ -131,6 +142,7 @@ __all__ = [
     "SkillMention",
     "SkillSource",
     "SkillVocabulary",
+    "SubmissionStatus",
     "SuggestionStatus",
     "clean_multiline",
     "clean_optional_single_line",

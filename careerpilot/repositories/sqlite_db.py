@@ -203,6 +203,39 @@ MIGRATIONS: tuple[SchemaMigration, ...] = (
             """,
         ),
     ),
+    SchemaMigration(
+        version=5,
+        name="add_application_drafts_table",
+        statements=(
+            """
+            CREATE TABLE IF NOT EXISTS application_drafts (
+                draft_id TEXT PRIMARY KEY,
+                candidate_id TEXT NOT NULL,
+                job_id TEXT NOT NULL,
+                resume_id TEXT NOT NULL,
+                safe_export_ref TEXT NOT NULL UNIQUE,
+                approved_suggestion_ids_json TEXT NOT NULL DEFAULT '[]',
+                submission_status TEXT NOT NULL
+                    CHECK (submission_status IN ('draft', 'submitted_manually')),
+                submitted_at TEXT,
+                created_at TEXT NOT NULL,
+                FOREIGN KEY (candidate_id)
+                    REFERENCES candidate_profiles (candidate_id)
+                    ON DELETE CASCADE,
+                FOREIGN KEY (job_id)
+                    REFERENCES job_descriptions (job_id)
+                    ON DELETE CASCADE,
+                FOREIGN KEY (resume_id)
+                    REFERENCES resume_documents (resume_id)
+                    ON DELETE CASCADE
+            )
+            """,
+            """
+            CREATE INDEX IF NOT EXISTS idx_drafts_candidate_id
+                ON application_drafts (candidate_id)
+            """,
+        ),
+    ),
 )
 
 

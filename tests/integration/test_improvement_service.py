@@ -29,7 +29,7 @@ def test_approval_state_machine_and_original_resume_immutability(tmp_path: Path)
     data_dir = tmp_path / "imp_data"
     db = SQLiteDatabase(data_dir / "careerpilot.db")
     db.initialize()
-    assert db.applied_migrations() == (1, 2, 3, 4)
+    assert db.applied_migrations() == (1, 2, 3, 4, 5)
 
     profile_repo = SQLiteProfileRepository(db)
     resume_repo = SQLiteResumeRepository(db)

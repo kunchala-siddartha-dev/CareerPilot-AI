@@ -1,5 +1,11 @@
 """Public interface for CareerPilot AI document processing and safe local storage."""
 
+from careerpilot.infrastructure.docx_exporter import (
+    delete_export_file,
+    export_application_docx,
+    read_export_bytes,
+    resolve_export_path,
+)
 from careerpilot.infrastructure.docx_extractor import (
     MAX_COMPRESSION_RATIO,
     MAX_UNCOMPRESSED_BYTES,
@@ -24,7 +30,11 @@ __all__ = [
     "REQUIRED_DOCX_ENTRIES",
     "ZIP_MAGIC_PREFIXES",
     "LocalFileStore",
+    "delete_export_file",
+    "export_application_docx",
     "extract_docx_text",
     "extract_pdf_text",
     "extract_safe_extension",
+    "read_export_bytes",
+    "resolve_export_path",
 ]

@@ -22,11 +22,11 @@ def _build_service(tmp_path: Path) -> tuple[SQLiteDatabase, ProfileService]:
 @pytest.mark.integration
 def test_migrations_are_idempotent(tmp_path: Path) -> None:
     db, _ = _build_service(tmp_path)
-    assert db.applied_migrations() == (1, 2, 3, 4)
+    assert db.applied_migrations() == (1, 2, 3, 4, 5)
 
     # Running initialize repeatedly must not fail or duplicate migration rows.
     db.initialize()
-    assert db.applied_migrations() == (1, 2, 3, 4)
+    assert db.applied_migrations() == (1, 2, 3, 4, 5)
 
 
 @pytest.mark.integration
