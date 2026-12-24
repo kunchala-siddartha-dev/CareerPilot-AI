@@ -1,9 +1,12 @@
-# Pinned runtime dependencies for CareerPilot AI (Segment 0 — Foundation)
+# Pinned runtime dependencies for CareerPilot AI
 # Regenerate deliberately after dependency updates and verify with `pip-audit`.
 annotated-types==0.8.0
+lxml==6.2.1
 pydantic==2.14.4
 pydantic-core==2.50.5
 pydantic-settings==2.16.4
+pypdf==6.21.4
+python-docx==1.2.0
 python-dotenv==1.2.4
 typing-extensions==4.16.0
 typing-inspection==0.4.5

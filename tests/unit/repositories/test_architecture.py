@@ -12,6 +12,7 @@ REPO_DIR = Path(__file__).resolve().parents[3] / "careerpilot" / "repositories"
 FORBIDDEN_IMPORT_PREFIXES = (
     "streamlit",
     "careerpilot.services",
+    "careerpilot.infrastructure",
     "careerpilot.ui",
 )
 

@@ -18,6 +18,13 @@ from careerpilot.domain.profile_models import (
     validate_optional_iso_date,
     validate_phone,
 )
+from careerpilot.domain.resume_models import (
+    ALLOWED_RESUME_EXTENSIONS,
+    MAX_RESUME_TEXT_LEN,
+    ExtractedDocument,
+    ResumeDocument,
+    ResumeStatus,
+)
 from careerpilot.domain.skill_normalizer import (
     ExtractedSkill,
     SkillExtractionResult,
@@ -40,16 +47,21 @@ from careerpilot.domain.skill_vocab import (
 )
 
 __all__ = [
+    "ALLOWED_RESUME_EXTENSIONS",
     "DEFAULT_VOCABULARY_PACKAGE",
     "DEFAULT_VOCABULARY_RESOURCE",
+    "MAX_RESUME_TEXT_LEN",
     "CandidateProfile",
     "CandidateSkill",
     "EducationRecord",
     "ExperienceRecord",
+    "ExtractedDocument",
     "ExtractedSkill",
     "FullCandidateProfile",
     "MatchType",
     "ProjectRecord",
+    "ResumeDocument",
+    "ResumeStatus",
     "SkillCategory",
     "SkillEntry",
     "SkillExtractionResult",

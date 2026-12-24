@@ -9,9 +9,10 @@ Local-first, deterministic career readiness, resume intelligence, and applicatio
 - **Segment 0 (Foundation & Configuration):** Implemented (`careerpilot/foundation/`, tests, tooling, PRD-00)
 - **Segment 1 (Skill Intelligence Engine):** Implemented (`careerpilot/domain/`, v1.0.0 SWE/Data/Cloud vocabulary, tests, PRD-01)
 - **Segment 2 (Candidate Profile Management):** Implemented (`careerpilot/domain/profile_models.py`, `careerpilot/repositories/`, `careerpilot/services/`, SQLite migrations, tests, PRD-02)
-- **Segments 3–9:** Pending
+- **Segment 3 (Resume Intake & Document Processing):** Implemented (`careerpilot/domain/resume_models.py`, `careerpilot/infrastructure/`, `resume_repository.py`, `resume_service.py`, migration v2, tests, PRD-03)
+- **Segments 4–9:** Pending
 
-See [docs/product/PRD-00-foundation.md](docs/product/PRD-00-foundation.md), [docs/product/PRD-01-skill-intelligence.md](docs/product/PRD-01-skill-intelligence.md), and [docs/product/PRD-02-candidate-profile.md](docs/product/PRD-02-candidate-profile.md) for specifications.
+See [PRD-00](docs/product/PRD-00-foundation.md), [PRD-01](docs/product/PRD-01-skill-intelligence.md), [PRD-02](docs/product/PRD-02-candidate-profile.md), and [PRD-03](docs/product/PRD-03-resume-intake.md) for specifications.
 
 ## Local Setup (Windows / PowerShell)
 
@@ -62,5 +63,6 @@ Lowest to highest priority:
 - It must never import `streamlit`, `domain`, `services`, `repositories`, `infrastructure`, or `ui`.
 - `careerpilot/domain/` holds pure-Python domain logic, profile models/validation, and the bundled versioned skill vocabulary (`careerpilot/domain/data/skills_v1.json`).
 - It may import the standard library and `careerpilot.foundation`, and must never import `streamlit`, `sqlite3`, `pypdf`, `docx`, `services`, `repositories`, `infrastructure`, or `ui`.
-- `careerpilot/repositories/` holds SQLite connection management, schema migrations, and 100% parameterized repositories. It must never import `streamlit`, `services`, or `ui`.
-- `careerpilot/services/` orchestrates domain validation, repositories, operation context, and PII-free logging. It must never import `streamlit`, `sqlite3`, or `ui`.
+- `careerpilot/repositories/` holds SQLite connection management, schema migrations, and 100% parameterized repositories. It must never import `streamlit`, `services`, `infrastructure`, or `ui`.
+- `careerpilot/infrastructure/` holds safe local file storage and PDF/DOCX extraction. It must never import `streamlit`, `sqlite3`, `services`, `repositories`, or `ui`.
+- `careerpilot/services/` orchestrates domain validation, repositories, infrastructure, operation context, and PII-free logging. It must never import `streamlit`, `sqlite3`, or `ui`.

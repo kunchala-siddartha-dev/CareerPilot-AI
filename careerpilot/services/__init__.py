@@ -1,5 +1,6 @@
 """Public interface for CareerPilot AI application services."""
 
 from careerpilot.services.profile_service import ProfileService
+from careerpilot.services.resume_service import ResumeService
 
-__all__ = ["ProfileService"]
+__all__ = ["ProfileService", "ResumeService"]

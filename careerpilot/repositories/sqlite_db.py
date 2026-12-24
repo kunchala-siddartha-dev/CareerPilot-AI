@@ -112,6 +112,32 @@ MIGRATIONS: tuple[SchemaMigration, ...] = (
             """,
         ),
     ),
+    SchemaMigration(
+        version=2,
+        name="add_resume_documents_table",
+        statements=(
+            """
+            CREATE TABLE IF NOT EXISTS resume_documents (
+                resume_id TEXT PRIMARY KEY,
+                candidate_id TEXT NOT NULL,
+                safe_storage_ref TEXT NOT NULL UNIQUE,
+                original_ext TEXT NOT NULL CHECK (original_ext IN ('.pdf', '.docx')),
+                file_size_bytes INTEGER NOT NULL CHECK (file_size_bytes > 0),
+                page_count INTEGER NOT NULL CHECK (page_count >= 0),
+                extracted_text TEXT NOT NULL,
+                status TEXT NOT NULL CHECK (status IN ('processed')),
+                created_at TEXT NOT NULL,
+                FOREIGN KEY (candidate_id)
+                    REFERENCES candidate_profiles (candidate_id)
+                    ON DELETE CASCADE
+            )
+            """,
+            """
+            CREATE INDEX IF NOT EXISTS idx_resume_candidate_id
+                ON resume_documents (candidate_id)
+            """,
+        ),
+    ),
 )
 
 
