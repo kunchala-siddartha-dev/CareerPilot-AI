@@ -1,0 +1,11 @@
+"""Public interface for CareerPilot AI persistence repositories."""
+
+from careerpilot.repositories.profile_repository import SQLiteProfileRepository
+from careerpilot.repositories.sqlite_db import MIGRATIONS, SchemaMigration, SQLiteDatabase
+
+__all__ = [
+    "MIGRATIONS",
+    "SQLiteDatabase",
+    "SQLiteProfileRepository",
+    "SchemaMigration",
+]
