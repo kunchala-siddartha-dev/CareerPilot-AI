@@ -14,6 +14,14 @@ from careerpilot.domain.jd_models import (
     normalize_jd_text,
     validate_requirement_category,
 )
+from careerpilot.domain.matching import (
+    CoverageStatus,
+    EvidenceItem,
+    MatchingEngine,
+    MatchReport,
+    MatchResult,
+    MatchStatus,
+)
 from careerpilot.domain.profile_models import (
     CandidateProfile,
     CandidateSkill,
@@ -72,7 +80,9 @@ __all__ = [
     "MAX_RESUME_TEXT_LEN",
     "CandidateProfile",
     "CandidateSkill",
+    "CoverageStatus",
     "EducationRecord",
+    "EvidenceItem",
     "ExperienceRecord",
     "ExtractedDocument",
     "ExtractedRequirement",
@@ -82,7 +92,11 @@ __all__ = [
     "JobDescription",
     "JobDescriptionWithRequirements",
     "JobRequirement",
+    "MatchReport",
+    "MatchResult",
+    "MatchStatus",
     "MatchType",
+    "MatchingEngine",
     "ProjectRecord",
     "ResumeDocument",
     "ResumeStatus",
