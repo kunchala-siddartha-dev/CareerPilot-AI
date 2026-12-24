@@ -21,7 +21,7 @@ def _build_service(tmp_path: Path) -> tuple[SQLiteDatabase, JobDescriptionServic
 @pytest.mark.integration
 def test_ingest_review_edit_add_remove_and_delete_jd(tmp_path: Path) -> None:
     db, service = _build_service(tmp_path)
-    assert db.applied_migrations() == (1, 2, 3)
+    assert db.applied_migrations() == (1, 2, 3, 4)
 
     saved = service.ingest_job_description(
         "• 4+ years of experience in Python, Postgres, and Docker\n• Bachelor's degree required",

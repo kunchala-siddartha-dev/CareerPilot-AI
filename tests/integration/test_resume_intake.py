@@ -40,9 +40,9 @@ def _build_services(tmp_path: Path) -> tuple[SQLiteDatabase, ProfileService, Res
 @pytest.mark.integration
 def test_migration_v2_applied_idempotently(tmp_path: Path) -> None:
     db, _, _, _ = _build_services(tmp_path)
-    assert db.applied_migrations() == (1, 2, 3)
+    assert db.applied_migrations() == (1, 2, 3, 4)
     db.initialize()
-    assert db.applied_migrations() == (1, 2, 3)
+    assert db.applied_migrations() == (1, 2, 3, 4)
 
 
 @pytest.mark.integration

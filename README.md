@@ -13,9 +13,10 @@ Local-first, deterministic career readiness, resume intelligence, and applicatio
 - **Segment 4 (Job Description Processing):** Implemented (`careerpilot/domain/jd_models.py`, `jd_extractor.py`, `jd_repository.py`, `jd_service.py`, migration v3, tests, PRD-04)
 - **Segment 5 (Resume-to-Job Matching Engine):** Implemented (`careerpilot/domain/matching.py`, `careerpilot/services/match_service.py`, tests, PRD-05)
 - **Segment 6 (Skill-Gap Analysis):** Implemented (`careerpilot/domain/gap_analysis.py`, tests, PRD-06)
-- **Segments 7–9:** Pending
+- **Segment 7 (Resume Improvement Engine):** Implemented (`careerpilot/domain/improvements.py`, `improvement_repository.py`, `improvement_service.py`, migration v4, tests, PRD-07)
+- **Segments 8–9:** Pending
 
-See [PRD-00](docs/product/PRD-00-foundation.md), [PRD-01](docs/product/PRD-01-skill-intelligence.md), [PRD-02](docs/product/PRD-02-candidate-profile.md), [PRD-03](docs/product/PRD-03-resume-intake.md), [PRD-04](docs/product/PRD-04-job-description.md), [PRD-05](docs/product/PRD-05-matching-engine.md), and [PRD-06](docs/product/PRD-06-skill-gap-analysis.md) for specifications.
+See [PRD-00](docs/product/PRD-00-foundation.md), [PRD-01](docs/product/PRD-01-skill-intelligence.md), [PRD-02](docs/product/PRD-02-candidate-profile.md), [PRD-03](docs/product/PRD-03-resume-intake.md), [PRD-04](docs/product/PRD-04-job-description.md), [PRD-05](docs/product/PRD-05-matching-engine.md), [PRD-06](docs/product/PRD-06-skill-gap-analysis.md), and [PRD-07](docs/product/PRD-07-resume-improvement.md) for specifications.
 
 ## Local Setup (Windows / PowerShell)
 

@@ -7,6 +7,13 @@ from careerpilot.domain.gap_analysis import (
     GapItem,
     GapTier,
 )
+from careerpilot.domain.improvements import (
+    APPROVED_SUGGESTION_STATUSES,
+    METRIC_PLACEHOLDER,
+    ImprovementSuggestion,
+    ResumeImprovementEngine,
+    SuggestionStatus,
+)
 from careerpilot.domain.jd_extractor import ExtractedRequirement, JDRequirementExtractor
 from careerpilot.domain.jd_models import (
     ALLOWED_REQUIREMENT_CATEGORIES,
@@ -78,6 +85,7 @@ from careerpilot.domain.skill_vocab import (
 __all__ = [
     "ALLOWED_REQUIREMENT_CATEGORIES",
     "ALLOWED_RESUME_EXTENSIONS",
+    "APPROVED_SUGGESTION_STATUSES",
     "CATEGORY_EDUCATION",
     "CATEGORY_EXPERIENCE",
     "CATEGORY_OTHER",
@@ -86,6 +94,7 @@ __all__ = [
     "FORBIDDEN_ABILITY_PHRASES",
     "MAX_JD_TEXT_LEN",
     "MAX_RESUME_TEXT_LEN",
+    "METRIC_PLACEHOLDER",
     "CandidateProfile",
     "CandidateSkill",
     "CoverageStatus",
@@ -100,6 +109,7 @@ __all__ = [
     "GapAnalyzer",
     "GapItem",
     "GapTier",
+    "ImprovementSuggestion",
     "JDRequirementExtractor",
     "JobDescription",
     "JobDescriptionWithRequirements",
@@ -111,6 +121,7 @@ __all__ = [
     "MatchingEngine",
     "ProjectRecord",
     "ResumeDocument",
+    "ResumeImprovementEngine",
     "ResumeStatus",
     "ReviewState",
     "SkillCategory",
@@ -120,6 +131,7 @@ __all__ = [
     "SkillMention",
     "SkillSource",
     "SkillVocabulary",
+    "SuggestionStatus",
     "clean_multiline",
     "clean_optional_single_line",
     "clean_single_line",

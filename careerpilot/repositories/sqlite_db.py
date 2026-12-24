@@ -172,6 +172,37 @@ MIGRATIONS: tuple[SchemaMigration, ...] = (
             """,
         ),
     ),
+    SchemaMigration(
+        version=4,
+        name="add_improvement_suggestions_table",
+        statements=(
+            """
+            CREATE TABLE IF NOT EXISTS improvement_suggestions (
+                suggestion_id TEXT PRIMARY KEY,
+                job_id TEXT NOT NULL,
+                resume_id TEXT NOT NULL,
+                target_section TEXT NOT NULL,
+                proposed_wording TEXT NOT NULL,
+                rationale TEXT NOT NULL,
+                source_evidence_ref TEXT NOT NULL
+                    CHECK (length(trim(source_evidence_ref)) > 0),
+                status TEXT NOT NULL
+                    CHECK (status IN ('pending', 'accepted', 'edited', 'rejected')),
+                requires_metric_confirmation INTEGER NOT NULL DEFAULT 0,
+                FOREIGN KEY (job_id)
+                    REFERENCES job_descriptions (job_id)
+                    ON DELETE CASCADE,
+                FOREIGN KEY (resume_id)
+                    REFERENCES resume_documents (resume_id)
+                    ON DELETE CASCADE
+            )
+            """,
+            """
+            CREATE INDEX IF NOT EXISTS idx_suggestions_job_resume
+                ON improvement_suggestions (job_id, resume_id)
+            """,
+        ),
+    ),
 )
 
 
